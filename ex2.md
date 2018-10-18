@@ -1,0 +1,2 @@
+Estratègia: Ritme
+
