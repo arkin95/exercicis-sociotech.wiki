@@ -1,1 +1,1 @@
-![](file:///C:/Users/User/Desktop/dtfon.jpg)
+![](https://github.com/arkin95/algoritm/blob/b6f97eef291777a6cf102eda51cf79d870ab930d/dtfon.jpg)
