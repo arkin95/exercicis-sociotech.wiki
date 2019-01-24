@@ -1,1 +1,3 @@
-![](file:///C:/Users/PC/Desktop/OPENDataBcn/memoriaopendata_aritz.pdf)
+
+        exercicis-sociotech/memoriaopendata_aritz.pdf
+      
