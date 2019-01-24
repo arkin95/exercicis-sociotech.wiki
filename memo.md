@@ -1,0 +1,1 @@
+![](file:///C:/Users/PC/Desktop/OPENDataBcn/memoriaopendata_aritz.pdf)
