@@ -1,2 +1,1 @@
-
-      
+https://github.com/arkin95/exercicis-sociotech/blob/master/memoriaopendata_aritz.pdf
